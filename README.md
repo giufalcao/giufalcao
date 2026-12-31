@@ -1,10 +1,13 @@
-# Giulia Falcão
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="Giulia Falcão, Senior Machine Learning Engineer" width="100%">
+</picture>
 
-**Senior Machine Learning Engineer.** I build LLM and ML systems that run in production, and the evaluation that decides if they ship.
+[![Portfolio](https://img.shields.io/badge/Portfolio-663040?style=for-the-badge)](https://giufalcao.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-663040?style=for-the-badge)](https://www.linkedin.com/in/giulia-falcao) [![Email](https://img.shields.io/badge/Email-663040?style=for-the-badge)](mailto:thegiuliacavalcanti@gmail.com)
+
+I build LLM and ML systems that run in production, and the evaluation that decides if they ship.
 
 Open to remote roles and consulting. Based in Recife, Brazil.
-
-[Portfolio](https://giufalcao.vercel.app) · [LinkedIn](https://www.linkedin.com/in/giulia-falcao) · [Email](mailto:thegiuliacavalcanti@gmail.com)
 
 ## What I can do for your team
 

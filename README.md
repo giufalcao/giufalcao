@@ -1,35 +1,38 @@
-## Giulia Falcão
+# Giulia Falcão
 
-Senior ML Engineer building reliable AI systems in production.
+**Senior Machine Learning Engineer.** I build LLM and ML systems that run in production, and the evaluation that decides if they ship.
 
-Currently @ [ReflexAI](https://www.reflexai.com) — LLM evaluation pipelines, generative personas, GCP infrastructure.
+Open to remote roles and consulting. Based in Recife, Brazil.
 
----
+[Portfolio](https://giufalcao.vercel.app) · [LinkedIn](https://www.linkedin.com/in/giulia-falcao) · [Email](mailto:thegiuliacavalcanti@gmail.com)
 
-**What I work on**
+## What I can do for your team
 
-- LLM engineering — LangGraph, LangChain, RAG, prompt engineering, observability
-- MLOps & data infrastructure — Databricks, MLflow, PySpark, Docker, GitHub Actions
-- Civic tech & open data — making government data accessible to everyone
+- **LLM features, from problem to deploy.** Agents, RAG and prompts, with tracing and LLM-as-a-judge so you know if a change made things better.
+- **Notebook to production.** Tested packages, scheduled pipelines and model promotion, so nobody has to run cells by hand.
+- **Cheaper, faster pipelines.** I look at what the job costs and how long it takes, then fix that.
 
-**Career impact**
+## Results
 
-| | |
+| Work | Result |
 |---|---|
-| 80% faster ETL | 3h → 36min runtime |
-| 60% cost reduction | $16,380 → $312/month |
-| 79% pipeline speedup | 3h15m → 40min |
+| [Pharmaceutical recommender](https://giufalcao.vercel.app/work/pharma-recommendation), Thoughtworks | Manual Databricks notebooks became an automated pipeline. Featurization cost down 60%, data preparation 79.4% faster |
+| ETL pipelines for a US tech client, CESAR | Execution time down 80% |
 
----
+In 5+ years of data science and machine learning I've been a data scientist at CESAR and Thoughtworks and, since 2025, a Senior ML Engineer working on conversation analytics and AI training simulations.
 
-**Featured projects**
+## Things I've built
 
-- [Formula-1 Data Pipeline](https://github.com/giufalcao/formula1-data-pipeline) — 70+ years of F1 data on Databricks + Azure Data Lake
-- [MongoDB Atlas Vector Search](https://github.com/giufalcao/mongodb-atlas-vector-search) — RAG retrieval pipeline with semantic search
-- [Voto Explicado](https://votoexplicado.com.br) — political transparency app for Brazilian congressional votes
+- [Session Recommender](https://github.com/giufalcao/session-recommender): a two-stage recommender on 216.7M shopping events, moved from notebooks into a tested package.
+- [Tucana Care](https://giufalcao.vercel.app/work/tucana-care): a clinical copilot that follows patients between sessions over WhatsApp and flags urgent cases.
+- [Voto Explicado](https://giufalcao.vercel.app/work/voto-explicado): Brazilian congressional votes made readable, for people who don't read roll calls.
+- [Agent Skills](https://giufalcao.vercel.app/agent-skills): two skills that keep an agent writing in your voice and designing on brand.
 
----
+## Stack
 
-`Python` · `FastAPI` · `LangGraph` · `GCP` · `MLflow` · `Databricks` · `PySpark`
+**LLM** LangGraph, LangChain, LangFuse, Opik, RAG, vector search\
+**MLOps and data** MLflow, Databricks, PySpark, Airflow, Docker, Terraform, GitHub Actions\
+**Cloud** GCP, BigQuery, Azure Data Lake, AWS S3, Datadog\
+**Code** Python, FastAPI, Pydantic, SQL, TypeScript
 
-[Portfolio](https://giufalcao.github.io) · [LinkedIn](https://www.linkedin.com/in/giulia-falcao) · [Email](mailto:thegiuliacavalcanti@gmail.com)
+Azure Data Engineer (DP-203). BSc Computer Science with academic honors. Portuguese (native), English (full professional).

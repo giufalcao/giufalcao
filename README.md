@@ -26,6 +26,7 @@ In 5+ years of data science and machine learning I've been a data scientist at C
 
 ## Things I've built
 
+- [br-tax-rag](https://github.com/giufalcao/br-tax-rag): a RAG system that answers Brazilian income tax questions and cites the law. Evaluation written first, leaked answers detected, article citation F1 from 0.34 to 0.40 on the test split.
 - [Session Recommender](https://github.com/giufalcao/session-recommender): a two-stage recommender on 216.7M shopping events, moved from notebooks into a tested package.
 - [Tucana Care](https://giufalcao.vercel.app/work/tucana-care): a clinical copilot that follows patients between sessions over WhatsApp and flags urgent cases.
 - [Voto Explicado](https://giufalcao.vercel.app/work/voto-explicado): Brazilian congressional votes made readable, for people who don't read roll calls.

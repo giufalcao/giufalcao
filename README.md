@@ -7,6 +7,8 @@
 
 I build LLM and ML systems that run in production, and the evaluation that decides if they ship.
 
+In 5+ years of data science and machine learning I've been a data scientist at CESAR and Thoughtworks and, since 2025, a Senior ML Engineer working on conversation analytics and AI training simulations.
+
 Open to remote roles and consulting. Based in Recife, Brazil.
 
 ## What I can do for your team
@@ -15,22 +17,22 @@ Open to remote roles and consulting. Based in Recife, Brazil.
 - **Notebook to production.** Tested packages, scheduled pipelines and model promotion, so nobody has to run cells by hand.
 - **Cheaper, faster pipelines.** I look at what the job costs and how long it takes, then fix that.
 
-## Results
+## LLM systems and evaluation
+
+- [br-tax-rag](https://github.com/giufalcao/br-tax-rag): a RAG system that answers Brazilian income tax questions and cites the law. I wrote the evaluation before the system, caught leaked answers and kept the whole project at US$ 1.89 in API calls.
+- [Voice Agent Lab](https://giufalcao.vercel.app/work/voice-agent-lab): a voice agent in Brazilian Portuguese, built without a framework. Median response went from 5.0 s to 1.6 s on replayed recordings of my voice. Work in progress.
+
+## Data and ML pipelines
 
 | Work | Result |
 |---|---|
 | [Pharmaceutical recommender](https://giufalcao.vercel.app/work/pharma-recommendation), Thoughtworks | Manual Databricks notebooks became an automated pipeline. Featurization cost down 60%, data preparation 79.4% faster |
 | ETL pipelines for a US tech client, CESAR | Execution time down 80% |
+| [Session Recommender](https://github.com/giufalcao/session-recommender) | A two-stage recommender on 216.7M shopping events, moved from notebooks into a tested package |
 
-In 5+ years of data science and machine learning I've been a data scientist at CESAR and Thoughtworks and, since 2025, a Senior ML Engineer working on conversation analytics and AI training simulations.
+## Also shipped
 
-## Things I've built
-
-- [br-tax-rag](https://github.com/giufalcao/br-tax-rag): a RAG system that answers Brazilian income tax questions and cites the law. Evaluation written first, leaked answers detected, article citation F1 from 0.34 to 0.40 on the test split.
-- [Session Recommender](https://github.com/giufalcao/session-recommender): a two-stage recommender on 216.7M shopping events, moved from notebooks into a tested package.
-- [Tucana Care](https://giufalcao.vercel.app/work/tucana-care): a clinical copilot that follows patients between sessions over WhatsApp and flags urgent cases.
-- [Voto Explicado](https://giufalcao.vercel.app/work/voto-explicado): Brazilian congressional votes made readable, for people who don't read roll calls.
-- [Agent Skills](https://giufalcao.vercel.app/agent-skills): two skills that keep an agent writing in your voice and designing on brand.
+[Tucana Care](https://giufalcao.vercel.app/work/tucana-care), a clinical copilot over WhatsApp. [Voto Explicado](https://giufalcao.vercel.app/work/voto-explicado), congressional votes in plain language. [Agent Skills](https://giufalcao.vercel.app/agent-skills), three small skills for funding calls, demo videos and MVP checks.
 
 ## Stack
 
